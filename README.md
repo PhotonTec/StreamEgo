@@ -1,8 +1,10 @@
 # StreamEgo
 
+[Project page](https://photontec.github.io/StreamEgo/) · [Paper on arXiv](https://arxiv.org/abs/2611.26165)
+
 Academic project page for **StreamEgo: Streaming Exocentric-to-Egocentric Video Generation**, following the [VGGT](https://vgg-t.github.io/) project-page template.
 
-The page starts with three continuous generation examples, followed by the abstract, paper teaser, Teacher / Student method diagrams, an inference pipeline with timing details, and all seven qualitative comparisons. Authors and numbered affiliations appear above the figures. The arXiv button is marked **coming soon** until the manuscript URL is available.
+The page starts with three continuous generation examples, followed by the abstract, paper teaser, Teacher / Student method diagrams, an inference pipeline with timing details, and all seven qualitative comparisons. Authors and numbered affiliations appear above the figures. The arXiv button links to the published manuscript.
 
 ## Local preview
 
@@ -16,7 +18,7 @@ Open http://127.0.0.1:8765. The preview server supports video seeking.
 
 GitHub Pages serves `dist/`. The workflow in `.github/workflows/pages.yml` publishes each push to `main`. No build or package installation is needed.
 
-To add the arXiv link later, replace the disabled `#arxiv-button` in `dist/index.html` with a link to the published manuscript, retaining its existing button classes.
+The homepage includes its canonical URL and a Google Search Console verification tag. Keep the verification tag in place to retain ownership verification. `dist/sitemap.xml` lists the canonical project page for submission to Search Console.
 
 ## Figures
 
